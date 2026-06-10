@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Analytics | Sage Do</title>
+    <style>
+        :root { --bg: #111827; --card: rgba(31, 41, 55, 0.8); --accent: #8b5cf6; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background: var(--bg); color: white; padding: 4rem; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-top: 2rem; }
+        .card { background: var(--card); border: 1px solid rgba(255,255,255,0.1); padding: 2rem; border-radius: 16px; backdrop-filter: blur(10px); }
+        .stat { font-size: 3rem; font-weight: 700; color: var(--accent); margin: 1rem 0; }
+        .back-btn { position: absolute; top: 2rem; right: 4rem; padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: white; border-radius: 8px; text-decoration: none; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="index.html" class="back-btn">← Back to Demos</a>
+    <h1>Marketing Command Center</h1>
+    <p style="color: #9ca3af; margin-top: 0.5rem;">Track ad spend and ROI across all platforms.</p>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>Total Ad Spend (30 Days)</h3>
+            <div class="stat">₹45,200</div>
+            <div style="color: #10b981;">Meta: ₹30k | Google: ₹15.2k</div>
+        </div>
+        <div class="card">
+            <h3>Return on Ad Spend (ROAS)</h3>
+            <div class="stat">4.2x</div>
+            <div style="color: #10b981;">↑ +0.8x from last month</div>
+        </div>
+        <div class="card">
+            <h3>Cost Per Acquisition (CPA)</h3>
+            <div class="stat">₹840</div>
+            <div style="color: #10b981;">↓ 12% decrease</div>
+        </div>
+        <div class="card">
+            <h3>Total Leads Generated</h3>
+            <div class="stat">142</div>
+            <div style="color: #10b981;">Via Landing Page & WhatsApp</div>
+        </div>
+    </div>
+</body>
+</html>
+

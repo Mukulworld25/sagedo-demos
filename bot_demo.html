@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Bot Demo | Sage Do</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --wa-color: #25D366;
+            --wa-dark: #128C7E;
+            --text-main: #f8fafc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--bg-color); display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .phone { width: 350px; height: 700px; background: #000; border-radius: 40px; padding: 15px; box-shadow: 0 20px 50px rgba(0,0,0,0.5); position: relative; }
+        .screen { background: #E5DDD5; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; display: flex; flex-direction: column; }
+        .wa-header { background: var(--wa-dark); color: white; padding: 20px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+        .avatar { width: 40px; height: 40px; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--wa-dark); }
+        .chat-area { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 15px; }
+        .msg { max-width: 80%; padding: 10px 15px; border-radius: 15px; font-size: 0.9rem; position: relative; }
+        .msg-received { background: white; color: #333; align-self: flex-start; border-top-left-radius: 0; }
+        .msg-sent { background: #DCF8C6; color: #333; align-self: flex-end; border-top-right-radius: 0; }
+        .buttons { display: flex; flex-direction: column; gap: 5px; margin-top: 5px; }
+        .wa-btn { background: transparent; border: 1px solid #00a884; color: #00a884; padding: 8px; border-radius: 8px; text-align: center; font-weight: 500; font-size: 0.85rem; cursor: pointer; }
+        .wa-input { background: white; padding: 15px; display: flex; gap: 10px; align-items: center; }
+        .wa-input input { flex: 1; border: none; background: #f0f2f5; padding: 10px 15px; border-radius: 20px; outline: none; }
+        .back-btn { position: absolute; top: 2rem; right: 4rem; padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white; border-radius: 8px; text-decoration: none; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="index.html" class="back-btn">← Back to Demos</a>
+    <div style="margin-right: 4rem;">
+        <h1 style="color: white; font-size: 3rem; margin-bottom: 1rem;">24/7 AI Receptionist</h1>
+        <p style="color: #94a3b8; max-width: 400px; line-height: 1.6; margin-bottom: 2rem;">Automatically handle inquiries, book appointments, and capture lead details while you sleep.</p>
+        <div style="display: flex; gap: 1rem; color: #10b981;">
+            <div>✓ Zero Response Delay</div>
+            <div>✓ CRM Integration</div>
+        </div>
+    </div>
+    <div class="phone">
+        <div class="screen">
+            <div class="wa-header">
+                <div class="avatar">SD</div>
+                <div>
+                    <div>Sage Do AI Assistant</div>
+                    <div style="font-size: 0.75rem; font-weight: 400; opacity: 0.8;">Online</div>
+                </div>
+            </div>
+            <div class="chat-area">
+                <div class="msg msg-sent">Hi, I'd like to book an SEO consultation.</div>
+                <div class="msg msg-received">
+                    Hi there! 👋 I'm the Sage AI assistant. I'd love to help you book a consultation with Bruno.
+                    <br><br>What day works best for you?
+                    <div class="buttons">
+                        <div class="wa-btn">Tomorrow</div>
+                        <div class="wa-btn">Next Week</div>
+                    </div>
+                </div>
+                <div class="msg msg-sent">Tomorrow at 2 PM.</div>
+                <div class="msg msg-received">
+                    Perfect! I've checked the calendar and 2 PM tomorrow is available. ✔️
+                    <br><br>I've added this to your CRM profile and sent a Google Meet link to your email. See you then!
+                </div>
+            </div>
+            <div class="wa-input">
+                <div style="font-size: 1.5rem; color: #8696a0;">😊</div>
+                <input type="text" placeholder="Type a message">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
